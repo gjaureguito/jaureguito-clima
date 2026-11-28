@@ -1,31 +1,21 @@
 {
- "generado": "2026-11-27T19:59+00:00",
- "desde": "27 de noviembre de 2025",
- "hasta": "26 de noviembre de 2026",
+ "generado": "2026-11-28T18:58+00:00",
+ "desde": "28 de noviembre de 2025",
+ "hasta": "27 de noviembre de 2026",
  "ultimo_dia": {
-  "fecha": "26 de noviembre de 2026",
-  "tmax": 30.0,
-  "tmin": 15.5,
-  "anom_max": -1.6,
+  "fecha": "27 de noviembre de 2026",
+  "tmax": 34.5,
+  "tmin": 17.3,
+  "anom_max": 2.9,
   "comparacion": {
    "tipo": "desde",
-   "fecha": "25 de noviembre de 2026",
-   "valor": 31.7,
-   "dias": 1
+   "fecha": "21 de noviembre de 2026",
+   "valor": 36.5,
+   "dias": 6
   }
  },
  "ultimos30": {
   "dias": [
-   {
-    "f": "28/10",
-    "dia": 28,
-    "dsem": 2,
-    "max": 29.8,
-    "min": 10.0,
-    "nmax": 27.9,
-    "nmin": 11.3,
-    "clase": "normal"
-   },
    {
     "f": "29/10",
     "dia": 29,
@@ -315,6 +305,16 @@
     "nmax": 31.6,
     "nmin": 15.0,
     "clase": "normal"
+   },
+   {
+    "f": "27/11",
+    "dia": 27,
+    "dsem": 4,
+    "max": 34.5,
+    "min": 17.3,
+    "nmax": 31.6,
+    "nmin": 15.0,
+    "clase": "normal"
    }
   ],
   "anom_max": 0.9,
@@ -329,19 +329,19 @@
   "mes": "noviembre",
   "anio": 2026,
   "anio_pasado": 2025,
-  "dias": 14,
+  "dias": 15,
   "desde_dia": 13,
-  "hasta_dia": 26,
+  "hasta_dia": 27,
   "este": {
-   "prom_max": 32.9,
+   "prom_max": 33.0,
    "prom_min": 17.4,
    "calor35": 3,
    "max": 40.2
   },
   "pasado": {
-   "prom_max": 34.6,
-   "prom_min": 16.8,
-   "calor35": 6,
+   "prom_max": 34.7,
+   "prom_min": 16.9,
+   "calor35": 7,
    "max": 39.4
   }
  },
@@ -455,17 +455,17 @@
   {
    "mes": "noviembre",
    "anio": 2026,
-   "prom_max": 32.0,
+   "prom_max": 32.1,
    "normal_max": 31.6,
-   "anom": 0.4,
+   "anom": 0.5,
    "clase": "normal",
    "calor35": 5,
    "heladas": 0,
-   "dias": 26
+   "dias": 27
   }
  ],
  "conteos": {
-  "calor35": 43,
+  "calor35": 42,
   "calor40": 3,
   "noches20": 45,
   "heladas": 29,

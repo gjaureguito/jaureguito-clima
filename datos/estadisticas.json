@@ -1,31 +1,21 @@
 {
- "generado": "2026-11-28T18:58+00:00",
- "desde": "28 de noviembre de 2025",
- "hasta": "27 de noviembre de 2026",
+ "generado": "2026-11-29T19:16+00:00",
+ "desde": "29 de noviembre de 2025",
+ "hasta": "28 de noviembre de 2026",
  "ultimo_dia": {
-  "fecha": "27 de noviembre de 2026",
-  "tmax": 34.5,
-  "tmin": 17.3,
-  "anom_max": 2.9,
+  "fecha": "28 de noviembre de 2026",
+  "tmax": 37.5,
+  "tmin": 19.0,
+  "anom_max": 5.9,
   "comparacion": {
    "tipo": "desde",
-   "fecha": "21 de noviembre de 2026",
-   "valor": 36.5,
-   "dias": 6
+   "fecha": "13 de noviembre de 2026",
+   "valor": 40.2,
+   "dias": 15
   }
  },
  "ultimos30": {
   "dias": [
-   {
-    "f": "29/10",
-    "dia": 29,
-    "dsem": 3,
-    "max": 32.5,
-    "min": 12.0,
-    "nmax": 27.9,
-    "nmin": 11.3,
-    "clase": "caluroso"
-   },
    {
     "f": "30/10",
     "dia": 30,
@@ -315,6 +305,16 @@
     "nmax": 31.6,
     "nmin": 15.0,
     "clase": "normal"
+   },
+   {
+    "f": "28/11",
+    "dia": 28,
+    "dsem": 5,
+    "max": 37.5,
+    "min": 19.0,
+    "nmax": 31.6,
+    "nmin": 15.0,
+    "clase": "caluroso"
    }
   ],
   "anom_max": 0.9,
@@ -329,19 +329,19 @@
   "mes": "noviembre",
   "anio": 2026,
   "anio_pasado": 2025,
-  "dias": 15,
+  "dias": 16,
   "desde_dia": 13,
-  "hasta_dia": 27,
+  "hasta_dia": 28,
   "este": {
-   "prom_max": 33.0,
-   "prom_min": 17.4,
-   "calor35": 3,
+   "prom_max": 33.3,
+   "prom_min": 17.5,
+   "calor35": 4,
    "max": 40.2
   },
   "pasado": {
-   "prom_max": 34.7,
-   "prom_min": 16.9,
-   "calor35": 7,
+   "prom_max": 34.8,
+   "prom_min": 17.2,
+   "calor35": 8,
    "max": 39.4
   }
  },
@@ -455,19 +455,19 @@
   {
    "mes": "noviembre",
    "anio": 2026,
-   "prom_max": 32.1,
+   "prom_max": 32.3,
    "normal_max": 31.6,
-   "anom": 0.5,
+   "anom": 0.7,
    "clase": "normal",
-   "calor35": 5,
+   "calor35": 6,
    "heladas": 0,
-   "dias": 27
+   "dias": 28
   }
  ],
  "conteos": {
   "calor35": 42,
   "calor40": 3,
-  "noches20": 45,
+  "noches20": 44,
   "heladas": 29,
   "racha35": 7,
   "dias_con_dato": 339

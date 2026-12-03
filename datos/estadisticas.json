@@ -1,41 +1,21 @@
 {
- "generado": "2026-12-02T09:03+00:00",
- "desde": "1 de diciembre de 2025",
- "hasta": "30 de noviembre de 2026",
+ "generado": "2026-12-03T13:29+00:00",
+ "desde": "3 de diciembre de 2025",
+ "hasta": "2 de diciembre de 2026",
  "ultimo_dia": {
-  "fecha": "30 de noviembre de 2026",
-  "tmax": 34.0,
-  "tmin": 22.9,
-  "anom_max": 2.4,
+  "fecha": "2 de diciembre de 2026",
+  "tmax": 25.0,
+  "tmin": 15.0,
+  "anom_max": -9.4,
   "comparacion": {
    "tipo": "desde",
-   "fecha": "29 de noviembre de 2026",
-   "valor": 36.6,
+   "fecha": "1 de diciembre de 2026",
+   "valor": 36.7,
    "dias": 1
   }
  },
  "ultimos30": {
   "dias": [
-   {
-    "f": "01/11",
-    "dia": 1,
-    "dsem": 6,
-    "max": 30.5,
-    "min": 13.6,
-    "nmax": 31.6,
-    "nmin": 15.0,
-    "clase": "normal"
-   },
-   {
-    "f": "02/11",
-    "dia": 2,
-    "dsem": 0,
-    "max": 27.9,
-    "min": 14.5,
-    "nmax": 31.6,
-    "nmin": 15.0,
-    "clase": "fresco"
-   },
    {
     "f": "03/11",
     "dia": 3,
@@ -315,9 +295,29 @@
     "nmax": 31.6,
     "nmin": 15.0,
     "clase": "normal"
+   },
+   {
+    "f": "01/12",
+    "dia": 1,
+    "dsem": 1,
+    "max": 36.7,
+    "min": 19.5,
+    "nmax": 34.4,
+    "nmin": 18.0,
+    "clase": "normal"
+   },
+   {
+    "f": "02/12",
+    "dia": 2,
+    "dsem": 2,
+    "max": 25.0,
+    "min": 15.0,
+    "nmax": 34.4,
+    "nmin": 18.0,
+    "clase": "fresco"
    }
   ],
-  "anom_max": 0.9,
+  "anom_max": 0.8,
   "cuenta": {
    "caluroso": 7,
    "normal": 17,
@@ -326,27 +326,14 @@
   }
  },
  "interanual": {
-  "mes": "noviembre",
+  "mes": "diciembre",
   "anio": 2026,
   "anio_pasado": 2025,
-  "dias": 18,
-  "desde_dia": 13,
-  "hasta_dia": 30,
-  "este": {
-   "prom_max": 33.5,
-   "prom_min": 17.8,
-   "calor35": 5,
-   "max": 40.2
-  },
-  "pasado": {
-   "prom_max": 34.0,
-   "prom_min": 17.5,
-   "calor35": 8,
-   "max": 39.4
-  }
+  "dias": 2,
+  "listo_el": "6 de diciembre"
  },
  "curiosos": [
-  "El cambio más brusco: el 3 de marzo de 2026 la máxima bajó de 40° a 28,5° de un día para el otro (11,5° menos).",
+  "El cambio más brusco: el 2 de diciembre de 2026 la máxima bajó de 36,7° a 25° de un día para el otro (11,7° menos).",
   "La subida más rápida: el 24 de septiembre de 2026 pasó de 27,5° a 38,3° en un día.",
   "El día con más diferencia entre la mañana y la tarde fue el 2 de septiembre de 2026: arrancó con 5,8° y llegó a 32,5° (26,7° de diferencia).",
   "Diciembre de 2025 fue el mes con más días de mucho calor: 16 días con 35° o más.",
@@ -356,13 +343,13 @@
   {
    "mes": "diciembre",
    "anio": 2025,
-   "prom_max": 34.1,
+   "prom_max": 34.3,
    "normal_max": 34.4,
-   "anom": -0.3,
+   "anom": -0.1,
    "clase": "normal",
    "calor35": 16,
    "heladas": 0,
-   "dias": 31
+   "dias": 29
   },
   {
    "mes": "marzo",
@@ -465,7 +452,7 @@
   }
  ],
  "conteos": {
-  "calor35": 43,
+  "calor35": 44,
   "calor40": 3,
   "noches20": 44,
   "heladas": 29,

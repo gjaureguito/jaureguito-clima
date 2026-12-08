@@ -1,31 +1,21 @@
 {
- "generado": "2026-12-08T00:32+00:00",
- "desde": "7 de diciembre de 2025",
- "hasta": "6 de diciembre de 2026",
+ "generado": "2026-12-08T22:26+00:00",
+ "desde": "8 de diciembre de 2025",
+ "hasta": "7 de diciembre de 2026",
  "ultimo_dia": {
-  "fecha": "6 de diciembre de 2026",
-  "tmax": 34.5,
-  "tmin": 19.5,
-  "anom_max": 0.1,
+  "fecha": "7 de diciembre de 2026",
+  "tmax": 36.0,
+  "tmin": 21.0,
+  "anom_max": 1.6,
   "comparacion": {
    "tipo": "desde",
-   "fecha": "5 de diciembre de 2026",
-   "valor": 34.5,
-   "dias": 1
+   "fecha": "1 de diciembre de 2026",
+   "valor": 36.7,
+   "dias": 6
   }
  },
  "ultimos30": {
   "dias": [
-   {
-    "f": "07/11",
-    "dia": 7,
-    "dsem": 5,
-    "max": 23.4,
-    "min": 9.5,
-    "nmax": 31.6,
-    "nmin": 15.0,
-    "clase": "fresco"
-   },
    {
     "f": "08/11",
     "dia": 8,
@@ -315,13 +305,23 @@
     "nmax": 34.4,
     "nmin": 18.0,
     "clase": "normal"
+   },
+   {
+    "f": "07/12",
+    "dia": 7,
+    "dsem": 0,
+    "max": 36.0,
+    "min": 21.0,
+    "nmax": 34.4,
+    "nmin": 18.0,
+    "clase": "normal"
    }
   ],
-  "anom_max": 0.6,
+  "anom_max": 1.0,
   "cuenta": {
    "caluroso": 7,
-   "normal": 17,
-   "fresco": 6,
+   "normal": 18,
+   "fresco": 5,
    "sin_dato": 0
   }
  },
@@ -329,18 +329,18 @@
   "mes": "diciembre",
   "anio": 2026,
   "anio_pasado": 2025,
-  "dias": 6,
+  "dias": 7,
   "desde_dia": 1,
-  "hasta_dia": 6,
+  "hasta_dia": 7,
   "este": {
-   "prom_max": 31.3,
-   "prom_min": 17.0,
-   "calor35": 1,
+   "prom_max": 32.0,
+   "prom_min": 17.5,
+   "calor35": 2,
    "max": 36.7
   },
   "pasado": {
-   "prom_max": 34.0,
-   "prom_min": 19.5,
+   "prom_max": 32.4,
+   "prom_min": 19.1,
    "calor35": 3,
    "max": 37.2
   }
@@ -356,13 +356,13 @@
   {
    "mes": "diciembre",
    "anio": 2025,
-   "prom_max": 34.2,
+   "prom_max": 34.6,
    "normal_max": 34.4,
-   "anom": -0.2,
+   "anom": 0.2,
    "clase": "normal",
    "calor35": 13,
    "heladas": 0,
-   "dias": 25
+   "dias": 24
   },
   {
    "mes": "marzo",
@@ -465,9 +465,9 @@
   }
  ],
  "conteos": {
-  "calor35": 41,
+  "calor35": 42,
   "calor40": 3,
-  "noches20": 42,
+  "noches20": 43,
   "heladas": 29,
   "racha35": 7,
   "dias_con_dato": 339

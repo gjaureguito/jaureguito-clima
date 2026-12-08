@@ -1,31 +1,21 @@
 {
- "generado": "2026-12-06T19:17+00:00",
- "desde": "6 de diciembre de 2025",
- "hasta": "5 de diciembre de 2026",
+ "generado": "2026-12-08T00:32+00:00",
+ "desde": "7 de diciembre de 2025",
+ "hasta": "6 de diciembre de 2026",
  "ultimo_dia": {
-  "fecha": "5 de diciembre de 2026",
+  "fecha": "6 de diciembre de 2026",
   "tmax": 34.5,
-  "tmin": 17.2,
+  "tmin": 19.5,
   "anom_max": 0.1,
   "comparacion": {
    "tipo": "desde",
-   "fecha": "1 de diciembre de 2026",
-   "valor": 36.7,
-   "dias": 4
+   "fecha": "5 de diciembre de 2026",
+   "valor": 34.5,
+   "dias": 1
   }
  },
  "ultimos30": {
   "dias": [
-   {
-    "f": "06/11",
-    "dia": 6,
-    "dsem": 4,
-    "max": 26.2,
-    "min": 15.7,
-    "nmax": 31.6,
-    "nmin": 15.0,
-    "clase": "fresco"
-   },
    {
     "f": "07/11",
     "dia": 7,
@@ -315,13 +305,23 @@
     "nmax": 34.4,
     "nmin": 18.0,
     "clase": "normal"
+   },
+   {
+    "f": "06/12",
+    "dia": 6,
+    "dsem": 6,
+    "max": 34.5,
+    "min": 19.5,
+    "nmax": 34.4,
+    "nmin": 18.0,
+    "clase": "normal"
    }
   ],
-  "anom_max": 0.5,
+  "anom_max": 0.6,
   "cuenta": {
    "caluroso": 7,
-   "normal": 16,
-   "fresco": 7,
+   "normal": 17,
+   "fresco": 6,
    "sin_dato": 0
   }
  },
@@ -329,18 +329,18 @@
   "mes": "diciembre",
   "anio": 2026,
   "anio_pasado": 2025,
-  "dias": 5,
+  "dias": 6,
   "desde_dia": 1,
-  "hasta_dia": 5,
+  "hasta_dia": 6,
   "este": {
-   "prom_max": 30.7,
-   "prom_min": 16.5,
+   "prom_max": 31.3,
+   "prom_min": 17.0,
    "calor35": 1,
    "max": 36.7
   },
   "pasado": {
-   "prom_max": 34.8,
-   "prom_min": 19.6,
+   "prom_max": 34.0,
+   "prom_min": 19.5,
    "calor35": 3,
    "max": 37.2
   }
@@ -356,13 +356,13 @@
   {
    "mes": "diciembre",
    "anio": 2025,
-   "prom_max": 34.0,
+   "prom_max": 34.2,
    "normal_max": 34.4,
-   "anom": -0.4,
+   "anom": -0.2,
    "clase": "normal",
    "calor35": 13,
    "heladas": 0,
-   "dias": 26
+   "dias": 25
   },
   {
    "mes": "marzo",

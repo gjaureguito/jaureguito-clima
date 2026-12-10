@@ -1,31 +1,21 @@
 {
- "generado": "2026-12-08T22:26+00:00",
- "desde": "8 de diciembre de 2025",
- "hasta": "7 de diciembre de 2026",
+ "generado": "2026-12-10T01:31+00:00",
+ "desde": "9 de diciembre de 2025",
+ "hasta": "8 de diciembre de 2026",
  "ultimo_dia": {
-  "fecha": "7 de diciembre de 2026",
-  "tmax": 36.0,
-  "tmin": 21.0,
-  "anom_max": 1.6,
+  "fecha": "8 de diciembre de 2026",
+  "tmax": 31.2,
+  "tmin": 20.3,
+  "anom_max": -3.2,
   "comparacion": {
    "tipo": "desde",
-   "fecha": "1 de diciembre de 2026",
-   "valor": 36.7,
-   "dias": 6
+   "fecha": "7 de diciembre de 2026",
+   "valor": 36.0,
+   "dias": 1
   }
  },
  "ultimos30": {
   "dias": [
-   {
-    "f": "08/11",
-    "dia": 8,
-    "dsem": 6,
-    "max": 29.0,
-    "min": 6.4,
-    "nmax": 31.6,
-    "nmin": 15.0,
-    "clase": "normal"
-   },
    {
     "f": "09/11",
     "dia": 9,
@@ -315,13 +305,23 @@
     "nmax": 34.4,
     "nmin": 18.0,
     "clase": "normal"
+   },
+   {
+    "f": "08/12",
+    "dia": 8,
+    "dsem": 1,
+    "max": 31.2,
+    "min": 20.3,
+    "nmax": 34.4,
+    "nmin": 18.0,
+    "clase": "fresco"
    }
   ],
-  "anom_max": 1.0,
+  "anom_max": 0.9,
   "cuenta": {
    "caluroso": 7,
-   "normal": 18,
-   "fresco": 5,
+   "normal": 17,
+   "fresco": 6,
    "sin_dato": 0
   }
  },
@@ -329,18 +329,18 @@
   "mes": "diciembre",
   "anio": 2026,
   "anio_pasado": 2025,
-  "dias": 7,
+  "dias": 8,
   "desde_dia": 1,
-  "hasta_dia": 7,
+  "hasta_dia": 8,
   "este": {
-   "prom_max": 32.0,
-   "prom_min": 17.5,
+   "prom_max": 31.9,
+   "prom_min": 17.9,
    "calor35": 2,
    "max": 36.7
   },
   "pasado": {
-   "prom_max": 32.4,
-   "prom_min": 19.1,
+   "prom_max": 31.9,
+   "prom_min": 18.6,
    "calor35": 3,
    "max": 37.2
   }
@@ -356,13 +356,13 @@
   {
    "mes": "diciembre",
    "anio": 2025,
-   "prom_max": 34.6,
+   "prom_max": 34.9,
    "normal_max": 34.4,
-   "anom": 0.2,
+   "anom": 0.5,
    "clase": "normal",
    "calor35": 13,
    "heladas": 0,
-   "dias": 24
+   "dias": 23
   },
   {
    "mes": "marzo",
@@ -467,7 +467,7 @@
  "conteos": {
   "calor35": 42,
   "calor40": 3,
-  "noches20": 43,
+  "noches20": 44,
   "heladas": 29,
   "racha35": 7,
   "dias_con_dato": 339

@@ -1,31 +1,21 @@
 {
- "generado": "2026-12-11T04:26+00:00",
- "desde": "10 de diciembre de 2025",
- "hasta": "9 de diciembre de 2026",
+ "generado": "2026-12-12T04:14+00:00",
+ "desde": "11 de diciembre de 2025",
+ "hasta": "10 de diciembre de 2026",
  "ultimo_dia": {
-  "fecha": "9 de diciembre de 2026",
-  "tmax": 32.5,
-  "tmin": 15.8,
-  "anom_max": -1.9,
+  "fecha": "10 de diciembre de 2026",
+  "tmax": 30.5,
+  "tmin": 19.5,
+  "anom_max": -3.9,
   "comparacion": {
    "tipo": "desde",
-   "fecha": "7 de diciembre de 2026",
-   "valor": 36.0,
-   "dias": 2
+   "fecha": "9 de diciembre de 2026",
+   "valor": 32.5,
+   "dias": 1
   }
  },
  "ultimos30": {
   "dias": [
-   {
-    "f": "10/11",
-    "dia": 10,
-    "dsem": 1,
-    "max": 30.5,
-    "min": 17.5,
-    "nmax": 31.6,
-    "nmin": 15.0,
-    "clase": "normal"
-   },
    {
     "f": "11/11",
     "dia": 11,
@@ -315,13 +305,23 @@
     "nmax": 34.4,
     "nmin": 18.0,
     "clase": "normal"
+   },
+   {
+    "f": "10/12",
+    "dia": 10,
+    "dsem": 3,
+    "max": 30.5,
+    "min": 19.5,
+    "nmax": 34.4,
+    "nmin": 18.0,
+    "clase": "fresco"
    }
   ],
-  "anom_max": 0.9,
+  "anom_max": 0.8,
   "cuenta": {
    "caluroso": 7,
-   "normal": 17,
-   "fresco": 6,
+   "normal": 16,
+   "fresco": 7,
    "sin_dato": 0
   }
  },
@@ -329,18 +329,18 @@
   "mes": "diciembre",
   "anio": 2026,
   "anio_pasado": 2025,
-  "dias": 9,
+  "dias": 10,
   "desde_dia": 1,
-  "hasta_dia": 9,
+  "hasta_dia": 10,
   "este": {
-   "prom_max": 32.0,
-   "prom_min": 17.7,
+   "prom_max": 31.8,
+   "prom_min": 17.8,
    "calor35": 2,
    "max": 36.7
   },
   "pasado": {
-   "prom_max": 32.0,
-   "prom_min": 18.3,
+   "prom_max": 32.3,
+   "prom_min": 18.6,
    "calor35": 3,
    "max": 37.2
   }
@@ -362,7 +362,7 @@
    "clase": "normal",
    "calor35": 13,
    "heladas": 0,
-   "dias": 22
+   "dias": 21
   },
   {
    "mes": "marzo",
@@ -467,7 +467,7 @@
  "conteos": {
   "calor35": 42,
   "calor40": 3,
-  "noches20": 44,
+  "noches20": 43,
   "heladas": 29,
   "racha35": 7,
   "dias_con_dato": 339

@@ -1,31 +1,21 @@
 {
- "generado": "2026-12-18T16:47+00:00",
- "desde": "18 de diciembre de 2025",
- "hasta": "17 de diciembre de 2026",
+ "generado": "2026-12-19T15:55+00:00",
+ "desde": "19 de diciembre de 2025",
+ "hasta": "18 de diciembre de 2026",
  "ultimo_dia": {
-  "fecha": "17 de diciembre de 2026",
-  "tmax": 36.7,
-  "tmin": 21.6,
-  "anom_max": 2.3,
+  "fecha": "18 de diciembre de 2026",
+  "tmax": 33.8,
+  "tmin": 23.0,
+  "anom_max": -0.6,
   "comparacion": {
    "tipo": "desde",
-   "fecha": "16 de diciembre de 2026",
-   "valor": 38.4,
+   "fecha": "17 de diciembre de 2026",
+   "valor": 36.7,
    "dias": 1
   }
  },
  "ultimos30": {
   "dias": [
-   {
-    "f": "18/11",
-    "dia": 18,
-    "dsem": 2,
-    "max": 28.3,
-    "min": 15.5,
-    "nmax": 31.6,
-    "nmin": 15.0,
-    "clase": "fresco"
-   },
    {
     "f": "19/11",
     "dia": 19,
@@ -315,13 +305,23 @@
     "nmax": 34.4,
     "nmin": 18.0,
     "clase": "normal"
+   },
+   {
+    "f": "18/12",
+    "dia": 18,
+    "dsem": 4,
+    "max": 33.8,
+    "min": 23.0,
+    "nmax": 34.4,
+    "nmin": 18.0,
+    "clase": "normal"
    }
   ],
-  "anom_max": -0.3,
+  "anom_max": -0.2,
   "cuenta": {
    "caluroso": 5,
-   "normal": 16,
-   "fresco": 9,
+   "normal": 17,
+   "fresco": 8,
    "sin_dato": 0
   }
  },
@@ -329,19 +329,19 @@
   "mes": "diciembre",
   "anio": 2026,
   "anio_pasado": 2025,
-  "dias": 17,
+  "dias": 18,
   "desde_dia": 1,
-  "hasta_dia": 17,
+  "hasta_dia": 18,
   "este": {
-   "prom_max": 32.9,
-   "prom_min": 18.2,
+   "prom_max": 33.0,
+   "prom_min": 18.5,
    "calor35": 6,
    "max": 38.5
   },
   "pasado": {
-   "prom_max": 32.8,
-   "prom_min": 18.5,
-   "calor35": 6,
+   "prom_max": 33.0,
+   "prom_min": 18.6,
+   "calor35": 7,
    "max": 37.5
   }
  },
@@ -349,7 +349,7 @@
   "El cambio más brusco: el 2 de diciembre de 2026 la máxima bajó de 36,7° a 25° de un día para el otro (11,7° menos).",
   "La subida más rápida: el 24 de septiembre de 2026 pasó de 27,5° a 38,3° en un día.",
   "El día con más diferencia entre la mañana y la tarde fue el 2 de septiembre de 2026: arrancó con 5,8° y llegó a 32,5° (26,7° de diferencia).",
-  "Diciembre de 2025 fue el mes con más días de mucho calor: 10 días con 35° o más.",
+  "Diciembre de 2025 fue el mes con más días de mucho calor: 9 días con 35° o más.",
   "El período más largo sin llegar a 35° duró 176 días, del 1 de abril de 2026 al 23 de septiembre de 2026."
  ],
  "meses": [
@@ -454,9 +454,9 @@
   }
  ],
  "conteos": {
-  "calor35": 43,
+  "calor35": 42,
   "calor40": 3,
-  "noches20": 43,
+  "noches20": 44,
   "heladas": 29,
   "racha35": 7,
   "dias_con_dato": 339

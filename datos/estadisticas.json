@@ -1,31 +1,21 @@
 {
- "generado": "2026-12-21T20:16+00:00",
- "desde": "21 de diciembre de 2025",
- "hasta": "20 de diciembre de 2026",
+ "generado": "2026-12-22T17:59+00:00",
+ "desde": "22 de diciembre de 2025",
+ "hasta": "21 de diciembre de 2026",
  "ultimo_dia": {
-  "fecha": "20 de diciembre de 2026",
-  "tmax": 34.7,
-  "tmin": 21.5,
-  "anom_max": 0.3,
+  "fecha": "21 de diciembre de 2026",
+  "tmax": 37.7,
+  "tmin": 22.0,
+  "anom_max": 3.3,
   "comparacion": {
    "tipo": "desde",
-   "fecha": "19 de diciembre de 2026",
-   "valor": 35.0,
-   "dias": 1
+   "fecha": "16 de diciembre de 2026",
+   "valor": 38.4,
+   "dias": 5
   }
  },
  "ultimos30": {
   "dias": [
-   {
-    "f": "21/11",
-    "dia": 21,
-    "dsem": 5,
-    "max": 36.5,
-    "min": 16.4,
-    "nmax": 31.6,
-    "nmin": 15.0,
-    "clase": "caluroso"
-   },
    {
     "f": "22/11",
     "dia": 22,
@@ -315,6 +305,16 @@
     "nmax": 34.4,
     "nmin": 18.0,
     "clase": "normal"
+   },
+   {
+    "f": "21/12",
+    "dia": 21,
+    "dsem": 0,
+    "max": 37.7,
+    "min": 22.0,
+    "nmax": 34.4,
+    "nmin": 18.0,
+    "clase": "caluroso"
    }
   ],
   "anom_max": -0.2,
@@ -329,13 +329,13 @@
   "mes": "diciembre",
   "anio": 2026,
   "anio_pasado": 2025,
-  "dias": 20,
+  "dias": 21,
   "desde_dia": 1,
-  "hasta_dia": 20,
+  "hasta_dia": 21,
   "este": {
-   "prom_max": 33.2,
-   "prom_min": 18.8,
-   "calor35": 7,
+   "prom_max": 33.4,
+   "prom_min": 18.9,
+   "calor35": 8,
    "max": 38.5
   },
   "pasado": {
@@ -455,19 +455,19 @@
   {
    "mes": "diciembre",
    "anio": 2026,
-   "prom_max": 33.2,
+   "prom_max": 33.4,
    "normal_max": 34.4,
-   "anom": -1.2,
+   "anom": -1.0,
    "clase": "fresco",
-   "calor35": 7,
+   "calor35": 8,
    "heladas": 0,
-   "dias": 20
+   "dias": 21
   }
  ],
  "conteos": {
-  "calor35": 42,
+  "calor35": 43,
   "calor40": 3,
-  "noches20": 44,
+  "noches20": 45,
   "heladas": 29,
   "racha35": 7,
   "dias_con_dato": 339

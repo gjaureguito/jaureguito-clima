@@ -1,31 +1,21 @@
 {
- "generado": "2026-12-22T17:59+00:00",
- "desde": "22 de diciembre de 2025",
- "hasta": "21 de diciembre de 2026",
+ "generado": "2026-12-23T17:55+00:00",
+ "desde": "23 de diciembre de 2025",
+ "hasta": "22 de diciembre de 2026",
  "ultimo_dia": {
-  "fecha": "21 de diciembre de 2026",
-  "tmax": 37.7,
-  "tmin": 22.0,
-  "anom_max": 3.3,
+  "fecha": "22 de diciembre de 2026",
+  "tmax": 38.2,
+  "tmin": 25.0,
+  "anom_max": 3.8,
   "comparacion": {
    "tipo": "desde",
    "fecha": "16 de diciembre de 2026",
    "valor": 38.4,
-   "dias": 5
+   "dias": 6
   }
  },
  "ultimos30": {
   "dias": [
-   {
-    "f": "22/11",
-    "dia": 22,
-    "dsem": 6,
-    "max": 31.2,
-    "min": 15.0,
-    "nmax": 31.6,
-    "nmin": 15.0,
-    "clase": "normal"
-   },
    {
     "f": "23/11",
     "dia": 23,
@@ -315,12 +305,22 @@
     "nmax": 34.4,
     "nmin": 18.0,
     "clase": "caluroso"
+   },
+   {
+    "f": "22/12",
+    "dia": 22,
+    "dsem": 1,
+    "max": 38.2,
+    "min": 25.0,
+    "nmax": 34.4,
+    "nmin": 18.0,
+    "clase": "caluroso"
    }
   ],
-  "anom_max": -0.2,
+  "anom_max": -0.1,
   "cuenta": {
-   "caluroso": 5,
-   "normal": 18,
+   "caluroso": 6,
+   "normal": 17,
    "fresco": 7,
    "sin_dato": 0
   }
@@ -329,17 +329,17 @@
   "mes": "diciembre",
   "anio": 2026,
   "anio_pasado": 2025,
-  "dias": 21,
+  "dias": 22,
   "desde_dia": 1,
-  "hasta_dia": 21,
+  "hasta_dia": 22,
   "este": {
-   "prom_max": 33.4,
-   "prom_min": 18.9,
-   "calor35": 8,
+   "prom_max": 33.6,
+   "prom_min": 19.2,
+   "calor35": 9,
    "max": 38.5
   },
   "pasado": {
-   "prom_max": 33.3,
+   "prom_max": 33.2,
    "prom_min": 18.8,
    "calor35": 8,
    "max": 39.5
@@ -455,17 +455,17 @@
   {
    "mes": "diciembre",
    "anio": 2026,
-   "prom_max": 33.4,
+   "prom_max": 33.6,
    "normal_max": 34.4,
-   "anom": -1.0,
-   "clase": "fresco",
-   "calor35": 8,
+   "anom": -0.8,
+   "clase": "normal",
+   "calor35": 9,
    "heladas": 0,
-   "dias": 21
+   "dias": 22
   }
  ],
  "conteos": {
-  "calor35": 43,
+  "calor35": 44,
   "calor40": 3,
   "noches20": 45,
   "heladas": 29,

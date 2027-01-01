@@ -1,31 +1,21 @@
 {
- "generado": "2026-12-31T18:48+00:00",
- "desde": "31 de diciembre de 2025",
- "hasta": "30 de diciembre de 2026",
+ "generado": "2027-01-01T18:53+00:00",
+ "desde": "1 de enero de 2026",
+ "hasta": "31 de diciembre de 2026",
  "ultimo_dia": {
-  "fecha": "30 de diciembre de 2026",
-  "tmax": 32.6,
-  "tmin": 20.6,
-  "anom_max": -1.8,
+  "fecha": "31 de diciembre de 2026",
+  "tmax": 33.2,
+  "tmin": 14.1,
+  "anom_max": -1.2,
   "comparacion": {
    "tipo": "desde",
    "fecha": "29 de diciembre de 2026",
    "valor": 38.0,
-   "dias": 1
+   "dias": 2
   }
  },
  "ultimos30": {
   "dias": [
-   {
-    "f": "01/12",
-    "dia": 1,
-    "dsem": 1,
-    "max": 36.7,
-    "min": 19.5,
-    "nmax": 34.4,
-    "nmin": 18.0,
-    "clase": "normal"
-   },
    {
     "f": "02/12",
     "dia": 2,
@@ -315,9 +305,19 @@
     "nmax": 34.4,
     "nmin": 18.0,
     "clase": "normal"
+   },
+   {
+    "f": "31/12",
+    "dia": 31,
+    "dsem": 3,
+    "max": 33.2,
+    "min": 14.1,
+    "nmax": 34.4,
+    "nmin": 18.0,
+    "clase": "normal"
    }
   ],
-  "anom_max": -0.2,
+  "anom_max": -0.3,
   "cuenta": {
    "caluroso": 6,
    "normal": 17,
@@ -329,19 +329,19 @@
   "mes": "diciembre",
   "anio": 2026,
   "anio_pasado": 2025,
-  "dias": 30,
+  "dias": 31,
   "desde_dia": 1,
-  "hasta_dia": 30,
+  "hasta_dia": 31,
   "este": {
-   "prom_max": 34.2,
-   "prom_min": 19.5,
+   "prom_max": 34.1,
+   "prom_min": 19.3,
    "calor35": 13,
    "max": 40.4
   },
   "pasado": {
-   "prom_max": 34.0,
-   "prom_min": 19.0,
-   "calor35": 15,
+   "prom_max": 34.1,
+   "prom_min": 19.2,
+   "calor35": 16,
    "max": 39.5
   }
  },
@@ -455,21 +455,21 @@
   {
    "mes": "diciembre",
    "anio": 2026,
-   "prom_max": 34.2,
+   "prom_max": 34.1,
    "normal_max": 34.4,
-   "anom": -0.2,
+   "anom": -0.3,
    "clase": "normal",
    "calor35": 13,
    "heladas": 0,
-   "dias": 30
+   "dias": 31
   }
  ],
  "conteos": {
-  "calor35": 41,
+  "calor35": 40,
   "calor40": 4,
-  "noches20": 46,
+  "noches20": 45,
   "heladas": 29,
-  "racha35": 4,
+  "racha35": 3,
   "dias_con_dato": 339
  },
  "extremos": {
